@@ -26,5 +26,5 @@ em microserviços**.
 
   1. [Descreva os macro-componentes de sua arquitetura utilizando a linguagem uDSL](./Descrevendo-um-sistema-com-a-uDSL)
   2. [Crie o arquivo de parametrização para a plataforma desejada](./parametrizacao) (EC2, K8S, etc)
-  3. Execute o gerador, passando os arquivos contendo o modelo e parâmetros.
-  4. Utilize os artefatos gerados para efetuar o deploy da aplicação na plataforma-alvo.
+  3. [Execute o gerador, passando os arquivos contendo o modelo e parâmetros.](./running)
+  4. [Utilize os artefatos gerados para efetuar o deploy da aplicação na plataforma-alvo.](./deploy)
